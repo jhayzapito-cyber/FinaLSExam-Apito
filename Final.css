@@ -1,0 +1,130 @@
+body{
+    display:flex;
+    align-items:center;
+    flex-direction: column;
+    background-color: #f5f7fb;
+    margin:0;
+}
+
+
+.navbar{
+    display: flex;
+    justify-content:space-evenly;
+    width:80%;
+    height:60px;
+    align-items: center;
+    background-color: rgb(102, 176, 241);
+    color: white;
+    border-radius:45px;
+    margin-top:20px;
+    border:2px solid #4a90e2;
+}
+
+#logo{
+    width:40px;
+    cursor:pointer;
+    border: black solid 2px;
+    border-radius: 2px;
+}
+
+.navbarbuttons{
+    background-color:rgba(255,255,255,.3);
+    border:1px solid white;
+    width:100px;
+    height:35px;
+    border-radius:45px;
+    color:white;
+    cursor:pointer;
+}
+
+/* MAIN BOX CONTAINERS */
+.content,
+.homecontent{
+    width:60%;
+    min-height:350px;
+    margin-top:30px;
+    padding:25px;
+    border:2px solid #66b0f1;
+    border-radius:15px;
+    background-color:white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* SHOW / HIDE */
+.content{
+    display:none;
+}
+
+.homecontent{
+    display:block;
+}
+
+/* TEXT */
+.contenttitle{
+    margin-bottom:20px;
+    color:#66b0f1;
+}
+
+.splash{
+    text-align:center;
+    color:#66b0f1;
+}
+
+/* FORM LAYOUT BOX */
+form{
+    border:1px solid #ccc;
+    padding:20px;
+    border-radius:10px;
+    width:100%;
+    background-color:#fafafa;
+}
+
+/* LABEL + INPUT */
+.label{
+    display:inline-block;
+    width:150px;
+    font-weight:bold;
+}
+
+.field{
+    width:250px;
+    height:30px;
+    margin-top:10px;
+    border:1px solid #999;
+    border-radius:5px;
+    padding:5px;
+}
+
+/* BUTTONS */
+.btns{
+    margin-top:15px;
+    width:130px;
+    height:35px;
+    border:1px solid #66b0f1;
+    border-radius:8px;
+    background-color:#66b0f1;
+    color:white;
+    cursor:pointer;
+}
+
+.btns:hover{
+    background-color:#4a90e2;
+}
+
+/* BUTTON CONTAINER */
+#btncontainer{
+    display:flex;
+    gap:15px;
+    margin-top:15px;
+}
+
+/* READ / DELETE BOXES */
+#studentList,
+#deleteInfo{
+    margin-top:20px;
+    padding:15px;
+    border:1px dashed #66b0f1;
+    min-height:100px;
+    border-radius:10px;
+    background-color:#f9fbff;
+}
